@@ -1,5 +1,3 @@
-# Image Classification
-
 Assign an image input to one of a fixed set of categories. 
 <br> Problems: semantic gap, vietpoint variation, background clutter, illlumination challenges, etc. 
 <br> Need a data-driven approach. 
