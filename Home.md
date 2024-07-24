@@ -1,1 +1,1 @@
-Welcome to the Transformer_DeepLearning wiki!
+This is study notes about Deep Learning for Computer Vision course by University of Michigan. The materials are available on [EECS 498](https://www.youtube.com/watch?v=dJYGatp4SvA&list=PL5-TkQAfAZFbzxjBHtzdVCWE0Zbhomg7r).
