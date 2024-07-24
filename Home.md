@@ -1,1 +1,1 @@
-This is study notes about Deep Learning for Computer Vision course by University of Michigan. The materials are available on [EECS 498](https://www.youtube.com/watch?v=dJYGatp4SvA&list=PL5-TkQAfAZFbzxjBHtzdVCWE0Zbhomg7r).
+These are study notes for the Deep Learning for Computer Vision course offered by the University of Michigan. The materials are available in [EECS 498](https://www.youtube.com/watch?v=dJYGatp4SvA&list=PL5-TkQAfAZFbzxjBHtzdVCWE0Zbhomg7r).
